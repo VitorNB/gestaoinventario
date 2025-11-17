@@ -1,0 +1,92 @@
+/* src/index.css - Estilos Fixos Simples */
+
+/* Garante que o Tailwind não interfira mais */
+/* @tailwind base;
+@tailwind components;
+@tailwind utilities; */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8; /* Cor de fundo */
+    margin: 0;
+    padding: 0;
+}
+
+.inventory-container {
+    min-height: 100vh;
+    padding: 24px; /* p-6 */
+    max-width: 1280px; /* max-w-7xl */
+    margin: 0 auto;
+}
+
+.card-shadow {
+    background-color: white;
+    border-radius: 8px; /* rounded-lg */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* shadow-xl */
+    padding: 24px; /* p-6 */
+    margin-bottom: 24px;
+}
+
+.header-icon {
+    width: 48px;
+    height: 48px;
+    background-color: #1e3a8a; /* bg-blue-900 */
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header-title {
+    font-size: 24px; /* text-3xl */
+    font-weight: bold;
+    color: #1e3a8a; /* text-blue-900 */
+    margin: 0;
+}
+
+.btn-primary {
+    background-color: #2563eb; /* bg-blue-600 */
+    color: white;
+    padding: 12px 24px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.btn-primary:hover {
+    background-color: #1d4ed8; /* hover:bg-blue-700 */
+}
+
+/* Estilos da Tabela */
+.table-container {
+    overflow-x: auto;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.table-header {
+    background-color: #1e3a8a;
+    color: white;
+}
+
+.table-row {
+    border-bottom: 1px solid #e5e7eb;
+    transition: background-color 0.2s;
+}
+.table-row:hover {
+    background-color: #f9fafb;
+}
+
+.badge {
+    background-color: #dbeafe; /* bg-blue-100 */
+    color: #1e40af; /* text-blue-800 */
+    padding: 2px 12px;
+    border-radius: 9999px; /* rounded-full */
+    font-size: 14px;
+    font-weight: 600;
+    display: inline-block;
+}
